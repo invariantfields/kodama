@@ -1,0 +1,26 @@
+{
+  "default-note": {
+    "scope": "markdown",
+    "prefix": "fm",
+    "body": [
+      "---",
+      "title: ",
+      "page-title: ",
+      "taxon: ",
+      "data-taxon: ",
+      "date: ",
+      "parent: ",
+      "backlinks: true",
+      "transparent-backlinks: false",
+      "references: true",
+      "collect: false",
+      "asref: false",
+      "asback: true",
+      "footer-mode: ",
+      "footer-sort-by: ",
+      "---",
+      "$0"
+    ],
+    "description": "Insert full metadata front matter"
+  }
+}
